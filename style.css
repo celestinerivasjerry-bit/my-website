@@ -1,0 +1,320 @@
+/* ==========================================================================
+   RNDR® STUDIOS — CUSTOM STYLES & KINETIC ANIMATIONS
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+  background-color: #093294;
+}
+
+body {
+  background-color: #093294;
+  background-image:
+    repeating-linear-gradient(
+      -62deg,
+      rgba(255, 255, 255, 0.032) 0px,
+      rgba(255, 255, 255, 0.032) 1px,
+      transparent 1px,
+      transparent 34px
+    ),
+    radial-gradient(circle at 72% 28%, rgba(24, 92, 240, 0.55) 0%, rgba(9, 50, 148, 0.96) 58%, #06226B 100%);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #06226B;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6FF00;
+  border-radius: 999px;
+}
+
+/* Interactive Ambient Cursor Spotlight */
+.cursor-spotlight {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 440px;
+  height: 440px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(214, 255, 0, 0.11) 0%, rgba(19, 79, 214, 0.08) 45%, transparent 72%);
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  transition: opacity 0.3s ease;
+}
+
+/* Ambient Hero Floating Orbs */
+.ambient-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(75px);
+  z-index: 0;
+  opacity: 0.45;
+  animation: orbDrift 11s ease-in-out infinite alternate;
+}
+.orb-1 {
+  width: 320px;
+  height: 320px;
+  background: rgba(214, 255, 0, 0.22);
+  top: -40px;
+  right: 8%;
+}
+.orb-2 {
+  width: 280px;
+  height: 280px;
+  background: rgba(19, 79, 214, 0.55);
+  bottom: 80px;
+  left: 4%;
+  animation-delay: -5s;
+}
+
+@keyframes orbDrift {
+  0% { transform: translate(0px, 0px) scale(1); }
+  50% { transform: translate(22px, -18px) scale(1.08); }
+  100% { transform: translate(-18px, 16px) scale(0.95); }
+}
+
+/* Top Scroll Progress Bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  z-index: 70;
+  background: linear-gradient(90deg, #D6FF00 0%, #E4FF54 50%, #ffffff 100%);
+  box-shadow: 0 0 12px rgba(214, 255, 0, 0.8);
+  transition: width 0.08s linear;
+}
+
+/* Header Bar */
+.cobalt-nav {
+  background: rgba(9, 50, 148, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.25s ease;
+}
+.cobalt-nav.scrolled {
+  background: rgba(6, 34, 107, 0.94);
+  box-shadow: 0 12px 30px -10px rgba(4, 22, 71, 0.65);
+}
+
+/* Sticker Badge with Inner Dashed Border & Wiggle Animation */
+.sticker-badge {
+  background-color: #D6FF00;
+  color: #06226B;
+  border-radius: 9999px;
+  padding: 5px;
+  box-shadow: 0 14px 28px -8px rgba(4, 22, 71, 0.55);
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.sticker-badge:hover {
+  transform: scale(1.08) rotate(-4deg);
+}
+.sticker-badge-inner {
+  border: 2px dashed #06226B;
+  border-radius: 9999px;
+  padding: 8px 20px;
+}
+
+.badge-wiggle {
+  animation: badgeWiggle 4.2s ease-in-out infinite;
+}
+@keyframes badgeWiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(2.5deg); }
+  75% { transform: rotate(-2.5deg); }
+}
+
+/* Double-Ring Lime Pill Button */
+.lime-pill-btn {
+  position: relative;
+  background-color: #D6FF00;
+  color: #06226B;
+  border-radius: 9999px;
+  box-shadow:
+    0 0 0 4px #093294,
+    0 0 0 5.5px rgba(214, 255, 0, 0.75),
+    0 14px 28px -8px rgba(4, 22, 71, 0.6);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.lime-pill-btn:hover {
+  background-color: #E4FF54;
+  transform: translateY(-2px) scale(1.02);
+  box-shadow:
+    0 0 0 4px #093294,
+    0 0 0 6px #D6FF00,
+    0 18px 34px -8px rgba(4, 22, 71, 0.75);
+}
+.lime-pill-btn:active {
+  transform: scale(0.98);
+}
+
+/* Light Sweep Shimmer Effect on Primary CTAs */
+.shimmer-btn {
+  overflow: hidden;
+  position: relative;
+}
+.shimmer-btn::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -75%;
+  width: 50%;
+  height: 200%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.55) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: rotate(25deg);
+  animation: shimmerSweep 3.8s infinite;
+  pointer-events: none;
+}
+
+@keyframes shimmerSweep {
+  0% { left: -75%; }
+  35%, 100% { left: 135%; }
+}
+
+/* Status Pill */
+.status-pill {
+  background: rgba(5, 25, 78, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+}
+.status-pill:hover {
+  transform: translateX(4px);
+}
+
+/* Cobalt Surface Card */
+.cobalt-card {
+  background: linear-gradient(180deg, rgba(6, 34, 107, 0.88) 0%, rgba(4, 22, 71, 0.96) 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+  will-change: transform;
+}
+.cobalt-card:hover {
+  border-color: #D6FF00;
+  box-shadow: 0 22px 42px -14px rgba(4, 22, 71, 0.9), 0 0 20px -6px rgba(214, 255, 0, 0.25);
+}
+
+/* Per-Slide Services Deck */
+.service-slide-stage {
+  perspective: 1200px;
+}
+.service-slide-card {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 28px 60px -15px rgba(4, 22, 71, 0.9);
+  border-color: rgba(214, 255, 0, 0.35);
+}
+.service-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.25);
+  transition: all 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.service-dot:hover {
+  background: rgba(214, 255, 0, 0.7);
+}
+.service-dot.active {
+  width: 28px;
+  background: #D6FF00;
+  box-shadow: 0 0 10px rgba(214, 255, 0, 0.75);
+}
+
+/* Pulse Glow Behind Hero Showreel */
+.pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.45; transform: scale(0.95); }
+  50% { opacity: 0.85; transform: scale(1.06); }
+}
+
+/* Float Hero Keyframe */
+.animate-float-hero {
+  animation: floatHero 5.5s ease-in-out infinite;
+}
+@keyframes floatHero {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  50% { transform: translateY(-11px) rotate(-0.8deg); }
+}
+
+/* Kinetic Marquee Keyframes */
+.animate-marquee-left {
+  animation: marqueeLeft 28s linear infinite;
+}
+.animate-marquee-right {
+  animation: marqueeRight 32s linear infinite;
+}
+@keyframes marqueeLeft {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes marqueeRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0%); }
+}
+
+/* Crossed Marquee Hover Pause */
+.ribbon-wrapper:hover .animate-marquee-left,
+.ribbon-wrapper:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+/* Rotasi 90 derajat untuk video landscape agar tampil potrait penuh */
+.rotated-landscape-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 177.78%;
+  height: 56.25%;
+  transform: translate(-50%, -50%) rotate(90deg);
+  transform-origin: center center;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), width 0.35s ease, height 0.35s ease;
+}
+.rotated-landscape-frame.unrotated {
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+/* Modal Pop Animation */
+.modal-fade {
+  animation: modalFadeIn 0.25s ease-out forwards;
+}
+.modal-pop {
+  animation: modalPopIn 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+@keyframes modalFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes modalPopIn {
+  from { opacity: 0; transform: scale(0.9) translateY(14px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* Hide scrollbar for filter bar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
