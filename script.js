@@ -6,14 +6,9 @@ const PORTFOLIO_COLUMNS = [
         name: "Video Lomba Kreatif",
         duration: "00:50",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_1/view?usp=sharing"
-      },
-      {
-        name: "Visual Concept Edit",
-        duration: "00:45",
-        orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_2/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1azD_8fopuPGEJWrD8Zs3UHm1bs8YUobF/view?usp=drive_link"
       }
+
     ]
   },
   {
@@ -23,13 +18,13 @@ const PORTFOLIO_COLUMNS = [
         name: "Video Edukasi & Fakta",
         duration: "01:00",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_3/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1Sv0tH_bjBxH53AaWrbX504lO9dSNmBPZ/view?usp=drive_link"
       },
       {
         name: "Infografis Penjelasan",
         duration: "00:55",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_4/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1AzrQCdnbxx8LxNQLYztoFN9IbSuTDXx7/view?usp=drive_link"
       }
     ]
   },
@@ -40,13 +35,13 @@ const PORTFOLIO_COLUMNS = [
         name: "Recap Event & Acara",
         duration: "01:20",
         orientation: "landscape",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_5/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1Pp8IaHCHKYY-cDaG-RFvVRIjB4X-aa0J/view?usp=drive_link"
       },
       {
         name: "Highlight Sports",
         duration: "00:48",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_6/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/19y7-24B09pand2i_lw8rXpN2Q50828Hz/view?usp=drive_link"
       }
     ]
   },
@@ -57,13 +52,13 @@ const PORTFOLIO_COLUMNS = [
         name: "Animasi 2D & Teks",
         duration: "00:25",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_7/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1fPR-vDREfKKhtTe061SW_-XTygwyoN4D/view?usp=drive_link"
       },
       {
         name: "Logo & Intro Bumper",
         duration: "00:15",
         orientation: "landscape",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_8/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1H-FpDRbaueItgJmNHtv_7_ZTeetpMtZM/view?usp=drive_link"
       }
     ]
   },
@@ -74,13 +69,13 @@ const PORTFOLIO_COLUMNS = [
         name: "Video Iklan Produk",
         duration: "00:30",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_9/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/17AsM5_HewBcwiDKpM5FV6RoCDDPTbwzP/view?usp=drive_link"
       },
       {
         name: "Promo UMKM & Brand",
         duration: "00:40",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_10/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/10Qw7UeJWhnJ81CwQNgkLYwDbl9vg0T8X/view?usp=drive_link"
       }
     ]
   },
@@ -91,13 +86,13 @@ const PORTFOLIO_COLUMNS = [
         name: "TikTok & Reels Cut",
         duration: "00:42",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_11/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1-P_AWb6ZHd8sqITrxiyS_U-ESuikJb41/view?usp=drive_link"
       },
       {
         name: "Shorts Hook & Subtitle",
         duration: "00:52",
         orientation: "portrait",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_12/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1WGBlpNBsNGkGBzOum0xa8rniil6sFOsj/view?usp=drive_link"
       }
     ]
   },
@@ -108,14 +103,9 @@ const PORTFOLIO_COLUMNS = [
         name: "Vlog & Storytelling",
         duration: "02:15",
         orientation: "landscape",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_13/view?usp=sharing"
-      },
-      {
-        name: "Full Episode Highlight",
-        duration: "01:45",
-        orientation: "landscape",
-        driveUrl: "https://drive.google.com/file/d/GANTI_ID_VIDEO_14/view?usp=sharing"
+        driveUrl: "https://drive.google.com/file/d/1UE9aAKQvV2-fcG3dmb8pmya1iZu3i2Zi/view?usp=drive_link"
       }
+    
     ]
   }
 ];
